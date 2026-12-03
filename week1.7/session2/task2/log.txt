@@ -1,0 +1,3 @@
+INFO:root:calculate_average(): started
+DEBUG:root:total_score: [85, 90, 88], total_assignments: 003
+DEBUG:root:average: 87.67
