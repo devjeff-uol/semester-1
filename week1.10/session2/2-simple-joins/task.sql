@@ -1,6 +1,5 @@
 -- How many loyalty account holders are there in each tier? Show the tier and the count.
 
-
 -- Show each order's ID next to the name of the restaurant it came from.
 
 -- Show each menu item's name next to its restaurant's name.
