@@ -13,7 +13,7 @@ SELECT
     JOIN trips t ON m.member_id = t.member_id
     GROUP BY m.first_name, m.last_name
     HAVING number_of_trips > 10
-    ORDER BY number_of_trips DESC;
+    ORDER BY number_of_trips DESC, m.last_name;
 
 -- W3
 SELECT
